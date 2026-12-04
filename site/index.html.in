@@ -77,6 +77,10 @@ $sections
       <li><a href="https://github.com/blader/humanizer">Humanizer</a>: removes signs of
       AI-generated writing from text, useful for documentation and skill prose.
       MIT licensed.</li>
+      <li><a href="https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me">Matt Pocock's grill-me</a>:
+      has the agent interview you, one round of questions at a time, until a plan or
+      design has no unexamined decisions left. Useful before handing a solver or
+      prover change to an agent. MIT licensed.</li>
     </ul>
     <p>Other well-chosen collections can be proposed through a pull request that
     edits <code>site/index.html.in</code>.</p>
